@@ -46,6 +46,11 @@ What has been done (see link above):
 (They use a replay memory of 1 million frames)
 
 
+
+Deep Mind used this Network Architecture: 
+![](https://ai.intel.com/wp-content/uploads/sites/53/2017/11/deep-convolutional-neural-networks.png)
+
+
 Decisions:
 Input?
 E.g. use last 4 frames as input & stack them? -> Input shape: frame-dim * frame#
