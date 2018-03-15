@@ -30,13 +30,14 @@ Actions:
 
 Gym: how to... ________________________________
 
-import numpy as np
-import gym
 
-env = gym.make('Skiing-v0')
-env.reset() #reset to initialize environment, returns initial state
-env.observation_space #get information about observation space
-env.render() #visualize current state
-env.action_space #shows how many actions are possible
-env.step(1) #1 is action, returns (newstate,reward,done,info)
-env.env.get_action_meanings()
+* import numpy as np
+* import gym
+
+* env = gym.make('Skiing-v0')
+* env.reset() #reset to initialize environment, returns initial state
+* env.observation_space #get information about observation space
+* env.render() #visualize current state
+* env.action_space #shows how many actions are possible
+* env.step(1) #1 is action, returns (newstate,reward,done,info)
+* env.env.get_action_meanings()
