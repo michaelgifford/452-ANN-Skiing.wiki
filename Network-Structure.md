@@ -57,3 +57,10 @@ E.g. use last 4 frames as input & stack them? -> Input shape: frame-dim * frame#
 Memory? 
 store tuples of (pixels, chosen action, received reward) and use that during training (experience replay)
 instead of learning live?
+
+
+--- Training & making NN converge could take a week, experience replay helps.
+
+Example (Deep Q-Learning Algorithm): 
+
+![](https://ai.intel.com/wp-content/uploads/sites/53/2017/11/deep-Q-learning-algorithm.png)
