@@ -24,5 +24,19 @@ Observations:
 Actions:
     - action repeatedly performed for duration of k frames
     - k uniformly sampled from 2,3,4 (1 action per 2-4 frames)
-    - return info with env.action_space 
-    - Discrete(3) -> valid actions 0,1,2
+    - return info with env.action_space, env.env.get_action_meanings()
+    - Discrete(3) -> valid actions 0,1,2 (['NOOP','RIGHT','LEFT'])
+
+
+Gym: how to... ________________________________
+
+import numpy as np
+import gym
+
+env = gym.make('Skiing-v0')
+env.reset() #reset to initialize environment, returns initial state
+env.observation_space #get information about observation space
+env.render() #visualize current state
+env.action_space #shows how many actions are possible
+env.step(1) #1 is action, returns (newstate,reward,done,info)
+env.env.get_action_meanings()
