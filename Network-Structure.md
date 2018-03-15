@@ -24,9 +24,8 @@ ReLU layers (after each convolutional layer):
 - Function is applied to all values in input volume, changing all negative activations to 0 (which increases nonlinear properties of model & whole network, but doesn't affect "receptive fields" of convolutional layer
 - Node -> ReLU node
 
-Pooling: 
-- often use max pooling function
-- to progressively reduce space of representation (downsampling)
+Pooling (WE DONT WANT THIS, IT MIGHT HIDE THE CRUCIAL DETAILS) 
+- often use max pooling function, to progressively reduce space of representation (downsampling)
 
 Fully Connected layer (at the end):
 - decision making layer, e.g. using softmax
