@@ -30,8 +30,6 @@ Actions:
 
 Gym: how to... ________________________________
 
-
-* import numpy as np
 * import gym
 
 * env = gym.make('Skiing-v0')
